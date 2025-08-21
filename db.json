@@ -1,0 +1,66 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "email": "admin@gmail.com",
+      "password": "admin@123",
+      "role": "admin"
+    },
+    {
+      "id": "2",
+      "email": "user@gmail.com",
+      "password": "user123",
+      "role": "user"
+    }
+  ],
+  "product": [
+    {
+      "id": "1",
+      "name": "Jeans",
+      "image": "https://m.media-amazon.com/images/I/81M6E5ykdmL._UY1100_.jpg",
+      "category": "Dress",
+      "price": 500,
+      "Offer": "25%"
+    },
+    {
+      "id": "2",
+      "name": "Ladies Top",
+      "image": "https://m.media-amazon.com/images/I/91kvH28lONL._UY1100_.jpg",
+      "category": "Dress",
+      "price": 400,
+      "Offer": "20%"
+    },
+    {
+      "id": "3",
+      "name": "Shirt",
+      "image": "https://www.urbanofashion.com/cdn/shop/files/shirtsmocregfs-06-blue.jpg?v=1737733758",
+      "category": "Dress",
+      "price": 600,
+      "Offer": "30%"
+    },
+    {
+      "id": "4",
+      "name": "Jeans",
+      "image": "https://m.media-amazon.com/images/I/81M6E5ykdmL._UY1100_.jpg",
+      "category": "Dress",
+      "price": 500,
+      "Offer": "25%"
+    },
+    {
+      "id": "5",
+      "name": "Ladies Top",
+      "image": "https://m.media-amazon.com/images/I/91kvH28lONL._UY1100_.jpg",
+      "category": "Dress",
+      "price": 400,
+      "Offer": "20%"
+    },
+    {
+      "id": "b941",
+      "name": "Kids Top",
+      "price": "550",
+      "category": "Kids",
+      "offer": "",
+      "image": "https://thetribekids.com/cdn/shop/files/fefa-flutter-sleeveless-embroided-cotton-girls-top-light-blue-307780_1024x1024.jpg?v=1735213086"
+    }
+  ]
+}

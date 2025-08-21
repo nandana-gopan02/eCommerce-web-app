@@ -1,0 +1,12 @@
+.form-manage{
+ /* border: 1px solid black; */
+ text-align: center;
+ padding: 5px;
+}
+
+.text-inside{
+    height: 30px;
+    width:500px;
+    border-radius: 10px;
+    padding:5px
+}
